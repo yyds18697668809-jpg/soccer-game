@@ -1,5 +1,9 @@
 # Floodlight Five
 
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/yyds18697668809-jpg/soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/yyds18697668809-jpg/soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 A complete 5-a-side soccer game under the floodlights: **Emberfield Rovers vs Tidepool United**. Built for make.fun's *best soccer game* bounty — played offline in a desktop browser from static files, no network requests, no libraries.
 
 ![Floodlight Five](https://make.fun/bounty/best-soccer-game-20261207-1600)
